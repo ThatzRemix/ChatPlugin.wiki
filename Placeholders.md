@@ -6,6 +6,7 @@ Here are the four types:
 - `SERVER`: represents server-related placeholders (example: {online}, {date}, {uptime}...)
 - `INTEGRATIONS`: other plugins' placeholders hooked *natively*; see Integrations section
 
+Every placeholder specified in the plugin's messages must be closed in `{}`; the ones specified through PlaceholderAPI use `%%` instead (example: %ping%).
 ## Player placeholders
 ### Misc
 - `player`
