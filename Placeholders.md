@@ -4,4 +4,4 @@ Here are the four types:
 - `JUST_NAME`: it contains only the {player} placeholder which indicates a player's name.
 - `PLAYER`: players-related placeholders (example: {prefix}, {ip_address}, {ping}...)
 - `SERVER`: represents server-related placeholders (example: {online}, {date}, {uptime}...)
-- `INTEGRATIONS`: other plugins' placeholders hooked natively; see Integrations section
+- `INTEGRATIONS`: other plugins' placeholders hooked *natively*; see Integrations section
