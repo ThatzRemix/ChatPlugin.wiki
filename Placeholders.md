@@ -59,3 +59,20 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `player_kicks`: player's total kicks in database
 - `player_mutes`: player's total mutes in database
 - `messages_sent`: player's total messages sent
+
+## Server placeholders
+### Misc
+- `online`: local online players excluding vanished ones
+- `online_total`: global online players (BungeeCord)
+- `max_players`: max players amount (Spigot only)
+- `vanished`: vanished players amount
+- `server_date`: server date (format via messages.yml)
+- `enabled_worlds`: enabled worlds amount (config.yml)
+- `enabled_players`: enabled/loaded players amount
+- `startup_time`: plugin's startup time in ms
+- `last_reload_time`: plugin's last reload's time in ms
+
+### Version
+- `plugin_version`: ChatPlugin version (ex. 1.3.0)
+- `server_version`: current Spigot version (ex. 1.14.4)
+- `nms_version`: current NMS version (ex. v1_14_R3)
