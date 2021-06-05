@@ -71,11 +71,12 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `enabled_players`: enabled/loaded players amount
 - `startup_time`: plugin's startup time in ms
 - `last_reload_time`: plugin's last reload's time in ms
+- `uptime`: server's uptime (ex. 5 hour, 29 minutes)
 
 ### Version
 - `plugin_version`: ChatPlugin version (ex. 1.3.0)
 - `server_version`: current Spigot version (ex. 1.14.4)
-- `nms_version`: current NMS version (ex. v1_14_R3)
+- `server_nms_version`: current NMS version (ex. v1_14_R3)
 - `server_java_version`: Java version (ex. 11.1.0)
 - `server_protocol`: Spigot version's protocol (ex. 498)
 
@@ -90,3 +91,25 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `total_kicks`: total registered kicks in database
 - `total_mutes`: total registered mutes in database
 
+### Memory & storage
+- `max_memory`: max RAM the JVM will attempt to use
+- `total_memory`: allocated RAM for the server
+- `used_memory`: currently used RAM (total - free)
+- `free_memory`: available RAM amount
+- `total_storage`: SSD/HDD max capacity in GB (ex. 240.0)
+- `used_storage`: used storage amount in GB
+- `free_storage`: free storage amount in GB
+
+### TPS
+- `tps_1_min`: last 1 minute's average TPS (ex. 19.95)
+- `tps_5_min`: last 5 minutes' average TPS
+- `tps_15_min`: last 15 minutes' average TPS
+- `tps_1_min_format`: formatted last 1m TPS with color
+- `tps_5_min_format`: formatted last 5m TPS with color
+- `tps_15_min_format`: formatted last 15m TPS with color
+
+### System
+- `server_os_name`: current OS' name (ex. Linux)
+- `server_os_arch`: current OS' architecture (ex. amd64)
+- `server_os_version`: current OS' version (ex. 10.0)
+- `active_threads`: active threads amount, integer
