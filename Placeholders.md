@@ -76,3 +76,17 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `plugin_version`: ChatPlugin version (ex. 1.3.0)
 - `server_version`: current Spigot version (ex. 1.14.4)
 - `nms_version`: current NMS version (ex. v1_14_R3)
+- `server_java_version`: Java version (ex. 11.1.0)
+- `server_protocol`: Spigot version's protocol (ex. 498)
+
+### BungeeCord
+- `server_id`: server's ID set in config.yml
+- `server_display_name`: server's display name
+
+### Database stats
+- `total_players`: total players in database, integer
+- `total_bans`: total registered bans in database
+- `total_warnings`: total registered warnings in database
+- `total_kicks`: total registered kicks in database
+- `total_mutes`: total registered mutes in database
+
