@@ -8,4 +8,9 @@ Here are the four types:
 
 ## Player placeholders
 ### Misc
-- 
+- `player`
+display a player's name
+- `uuid`
+display a player's UUID
+- `ip_address`
+display a player's IP address
