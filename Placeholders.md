@@ -27,4 +27,6 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `gamemode`: player's gamemode (ex. adventure)
 - `ping`: player's ping in ms, integer
 - `ping_format`: formatted ping with color
-- `language`: player's
+- `language`: player's language's name
+- `last_login`: last login time (ex. 1 hour, 36 minutes)
+- `time_played`: time played on current server
