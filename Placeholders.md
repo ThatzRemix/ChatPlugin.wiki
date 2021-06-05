@@ -5,3 +5,7 @@ Here are the four types:
 - `PLAYER`: players-related placeholders (example: {prefix}, {ip_address}, {ping}...)
 - `SERVER`: represents server-related placeholders (example: {online}, {date}, {uptime}...)
 - `INTEGRATIONS`: other plugins' placeholders hooked *natively*; see Integrations section
+
+## Player placeholders
+### Misc
+- 
