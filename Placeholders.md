@@ -38,3 +38,5 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `tag_prefix`: player's rank's tag's prefix
 - `tag_suffix`: player's rank's tag's suffix
 - `tag_color`: player's rank's tag's color (ex. &e&l)
+- `chat_color`: player's rank's chat color
+- `rank_description`: player's rank's description
