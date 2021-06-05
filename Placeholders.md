@@ -19,3 +19,9 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `x`: player's X coordinate, integer
 - `y`: player's Y coordinate, integer
 - `z`: player's Z coordinate, integer
+- `yaw`: player's head's yaw, float (ex. 90.0)
+- `pitch`: player's head's pitch, float
+- `world`: player's world's name
+- `online_world`: online players in current world
+- `vanished_world`: vanished players in current world
+- `gamemode`: player's gamemode (ex. adventure)
