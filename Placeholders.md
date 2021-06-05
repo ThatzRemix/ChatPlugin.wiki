@@ -40,3 +40,14 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `tag_color`: player's rank's tag's color (ex. &e&l)
 - `chat_color`: player's rank's chat color
 - `rank_description`: player's rank's description
+
+### IP lookup
+- `isp`: player's Internet Service Provider
+- `continent`: player's continent
+- `country`: player's country
+- `subdivisions`: geo-subdivisions (ex. France's depts.)
+- `city`: city; may be null: "unknown location"
+- `postal_code`: postal code, integer; may be null: -1
+- `latitude`: player's latitude coordinate (ex. 23.834)
+- `longitude`: player's longitude coordinate
+- `accuracy_radius`: accuracy radius in kilometers
