@@ -51,3 +51,11 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `latitude`: player's latitude coordinate (ex. 23.834)
 - `longitude`: player's longitude coordinate
 - `accuracy_radius`: accuracy radius in kilometers
+
+### Database stats
+- `player_id`: player's ID in database, integer
+- `player_bans`: player's total bans in database
+- `player_warnings`: player's total warnings in database
+- `player_kicks`: player's total kicks in database
+- `player_mutes`: player's total mutes in database
+- `messages_sent`: player's total messages sent
