@@ -115,9 +115,9 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `active_threads`: active threads amount, integer
 
 ## Integrations placeholders
-## ViaVersion/ProtocolSupport
+### ViaVersion/ProtocolSupport
 - `version`: player's current version
 - `version_protocol`: player's current version's protocol (ex. 498)
 
-## Essentials(X)/Vault
+### Essentials(X)/Vault
 - `balance`: player's balance (ex. 35.97)
