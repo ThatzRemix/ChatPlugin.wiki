@@ -1,0 +1,1 @@
+ChatPlugin includes an IP lookup module which is based on MaxMind
