@@ -113,3 +113,11 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `server_os_arch`: current OS' architecture (ex. amd64)
 - `server_os_version`: current OS' version (ex. 10.0)
 - `active_threads`: active threads amount, integer
+
+## Integrations placeholders
+## ViaVersion/ProtocolSupport
+- `version`: player's current version
+- `version_protocol`: player's current version's protocol (ex. 498)
+
+## Essentials(X)/Vault
+- `balance`: player's balance (ex. 35.97)
