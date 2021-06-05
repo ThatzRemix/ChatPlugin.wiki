@@ -9,9 +9,7 @@ Here are the four types:
 Every placeholder specified in the plugin's messages must be closed in `{}`; the ones specified through PlaceholderAPI use `%%` instead (example: %ping%).
 ## Player placeholders
 ### Misc
-- `player`
-display a player's name
-- `uuid`
-display a player's UUID
-- `ip_address`
-display a player's IP address
+- `player`: display a player's name
+- `uuid`: display a player's UUID
+- `ip_address`: display a player's IP address
+- 
