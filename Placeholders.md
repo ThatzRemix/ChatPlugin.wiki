@@ -30,3 +30,11 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `language`: player's language's name
 - `last_login`: last login time (ex. 1 hour, 36 minutes)
 - `time_played`: time played on current server
+
+### Rank
+- `rank`: player's rank's ID
+- `prefix`: player's rank's prefix
+- `suffix`: player's rank's suffix
+- `tag_prefix`: player's rank's tag's prefix
+- `tag_suffix`: player's rank's tag's suffix
+- `tag_color`: player's rank's tag's color (ex. &e&l)
