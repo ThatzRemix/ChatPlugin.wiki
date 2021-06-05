@@ -9,7 +9,13 @@ Here are the four types:
 Every placeholder specified in the plugin's messages must be closed in `{}`; the ones specified through PlaceholderAPI use `%%` instead (example: %ping%).
 ## Player placeholders
 ### Misc
-- `player`: display a player's name
-- `uuid`: display a player's UUID
-- `ip_address`: display a player's IP address
-- 
+- `player`: player's name
+- `uuid`: player's UUID
+- `ip_address`: player's IP address
+- `health`: player's health, integer
+- `max_health`: player's max health, integer (ex. 20)
+- `food`: player's food level, integer (max: 20)
+- `xp`: player's experience level, integer
+- `x`: player's X coordinate, integer
+- `y`: player's Y coordinate, integer
+- `z`: player's Z coordinate, integer
