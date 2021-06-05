@@ -25,3 +25,6 @@ Every placeholder specified in the plugin's messages must be closed in `{}`; the
 - `online_world`: online players in current world
 - `vanished_world`: vanished players in current world
 - `gamemode`: player's gamemode (ex. adventure)
+- `ping`: player's ping in ms, integer
+- `ping_format`: formatted ping with color
+- `language`: player's
