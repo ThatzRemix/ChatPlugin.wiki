@@ -10,4 +10,21 @@ To enable the module, follow these steps:
 - save the file and reload the plugin using /chatplugin reload or /chatpluginbungee reload
 - test it everything works typing /iplookup &lt;your IP> and continue reading to improve the module's setup
 
-### d
+### Lookup method
+There are two types of IP lookup request methods: `REMOTE` and `LOCAL`. The first requests the lookup from MaxMind's GeoLite2 online web services which provide an easy way to get always updated information with just a HTTP(S) request. The second one, instead, makes use of a local database downloaded from MaxMind's website so that requests are handled locally. They both have pros and cons, here's a table that compares them:
+
+-|Remote|Local
+-|-|-
+Average response time|300-400ms|0ms
+Max requests per day|1000|unlimited
+Max requests per second|2/3|~500
+Anti ban evading system|not supported|supported
+Memory usage|N/A|very low
+Disk usage|0 MB|~70 MB
+Data age*|real time|depends
+
+As you can see a local setup works better in most cases, but if you don't need extremely fast response times it's okay to use the remote one. Just make sure your server doesn't request more than 1000 lookups per day: in that case errors would occur and the plugin would crash. If you want more than 1k requests per day with the remote mode you can also consider upgrading your MaxMind account to a paid plan.
+
+When using the local mode you can change the databases' folder and file names by editing the `ip-lookup.database` section in config.yml.
+
+### Load on join option
