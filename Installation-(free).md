@@ -3,7 +3,7 @@ Follow this guide to properly install ChatPlugin (free version) in your server(s
 ### Download
 Download the plugin's last JAR from SpigotMC or Bukkit website if you haven't already.
 
-### Single instance setup
+## Single instance setup
 The free version does not have BungeeCord support. You can only install it on a Spigot server. To do it, simply put the downloaded JAR in your server's plugins folder and (re)start the server. Please note that reloads are supported, but you **cannot** overwrite a JAR (if there was one already) while the server is running: doing so will cause lots of errors and no support will be given.
 Once the server has started correctly all configurations files should have been created and loaded.
 
