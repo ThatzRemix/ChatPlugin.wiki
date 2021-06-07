@@ -10,6 +10,8 @@ Once the server has started correctly all configurations files should have been 
 ### Database connection
 Data storage is handled by a database created by the plugin. There are currently two supported database engines: H2 (recommended) and SQLite. The premium version offers MySQL support, too. You can choose which one to use editing `storage.method` in config.yml. You can also choose what folder to save the files in and the database name. Encryption is not supported yet but it will be added soon. A plugin reload is necessary to make effective any change made to the database settings.
 
+---
+
 ### Plugin update
 To update the plugin to a newer version, follow these steps:
 - stop the server
