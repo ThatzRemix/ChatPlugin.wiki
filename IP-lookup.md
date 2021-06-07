@@ -26,7 +26,7 @@ Data age*|real time|depends
 
 As you can see a local setup works better in most cases, but if you don't need extremely fast response times it's okay to use the remote one. Just make sure your server doesn't request more than 1000 lookups per day: in that case errors would occur and the plugin would crash. If you want more than 1k requests per day with the remote mode you can also consider upgrading your MaxMind account to a paid plan.
 
-\* Data is gathered in real time when using the remote method, while local databases need to be updated to ensure data is always up to date: they are updated automatically every monday as soon as the server is restarted.
+\* Data is gathered in real time when using the remote method, while local databases need to be updated to ensure data is always up to date: they are updated automatically every Monday as soon as the server is restarted.
 
 When using the local mode you can change the databases' folder and file names by editing the `ip-lookup.database` section in config.yml.
 
